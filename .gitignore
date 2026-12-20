@@ -1,0 +1,47 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.ipynb_checkpoints/
+
+# Python generated models
+*.pkl
+*.joblib
+
+# Dataset files
+ml-service/data/raw/*
+ml-service/data/processed/*
+!ml-service/data/raw/.gitkeep
+!ml-service/data/processed/.gitkeep
+
+# Java / Maven
+backend/target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+
+# Temporary files
+*.tmp
+*.bak
